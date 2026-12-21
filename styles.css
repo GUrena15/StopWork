@@ -20,8 +20,8 @@ html, body {
     /* Sets default font-size to 16px, ensuring 1em = 16px; */
     font-size: 16px;
     max-width: 800px;
-    color: white;
-    background-color: navy;
+    color:white;
+    background-color: rgb(2, 2, 83);
 
 text-align:left;
 margin:auto;
@@ -42,6 +42,7 @@ margin:auto;
 }
 .center{
     text-align:center;
+    color:white;
 }
 
 /*********************************************************************
